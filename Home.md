@@ -8,8 +8,18 @@ Still the tend to standardized work process not cause a lack of free space for a
 
 # Why you would select the UDO for your project?
 ## SQL Operator
+## Assemblies handler
+A small handler that simplify search and loading of assemblies from user directories.
 
-## Assemblies managment
+**Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) and the [Doloro Networking Framework](https://github.com/ElbyFross/doloro-networking-framework) use that handler for loading user plugins.
+
+## Type replacer
+A manager that provides a way to develop a **plugin-friendly** handlers that should operate **undefined types** that will provided by plugin DLLs.
+Using the manager you could create a bridge between default types provided by core application and new types provided by plugins. 
+
+**Example:** The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **TypeReplacer** into the **AuthorityController** queries to provide the way to redefine the default data structures into the projects powered by it. 
+
+The [Datum Point](https://github.com/ElbyFross/datum-point) powered by the **DNF** overrides the default `User` or `BanInfo` classes from the **DNF AuthorityController** by self ones that have new members required to the app purposes.
 
 ## Members handler
 The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes features via a `MembersHandler` class that provides a lot of new ways to operate attributes and members simplifying development process.

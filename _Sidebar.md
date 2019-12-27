@@ -7,7 +7,7 @@
 * [ISqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/ISqlOperator)
 * [SQLOperatorHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/SqlOperatorHandler)
 
-# AssembliesManagement
+# Assemblies management
 ### API
 * [AssembliesHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/AssembliesHandler)
 * [MembersHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/MembersHandler)

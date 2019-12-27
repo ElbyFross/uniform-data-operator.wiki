@@ -1,4 +1,3 @@
-***
 ## SQL Operators
 ### Tutorials
 * [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL_attributes_overiview)
@@ -8,14 +7,11 @@
 * [ISqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/ISqlOperator)
 * [SQLOperatorHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/SqlOperatorHandler)
 
-***
 ## Assemblies management
 ### API
 * [AssembliesHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/AssembliesHandler)
 * [MembersHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/MembersHandler)
 * [TypeRaplacer](https://github.com/ElbyFross/uniform-data-operator/wiki/TypeRaplacer)
-
-***
 
 ## Binary features
 ### API
@@ -24,5 +20,3 @@
 
 ### Algorithms
 * [BoyerMoore](https://github.com/ElbyFross/uniform-data-operator/wiki/BoyerMoore)
-
-***

@@ -17,7 +17,7 @@
 
 ***
 
-## Binary
+## Binary features
 ### API
 * [SteamHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/BinarySteamHandler)
 * [BinaryHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/BinaryHandler)

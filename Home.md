@@ -8,10 +8,17 @@ Still the tend to standardized work process not cause a lack of free space for a
 
 # Why you would select the UDO for your project?
 ## SQL Operator
-## Assemblies handler
-A small handler that simplify search and loading of assemblies from user directories.
+One of most important features of the **UDO**, that allow bridging of an app with a SQL server and automatization of the common tasks.
 
-**Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) and the [Doloro Networking Framework](https://github.com/ElbyFross/doloro-networking-framework) use that handler for loading user plugins.
+#### Automatized features:
+* Creation of schemas and tables by table descriptor classes defined into the app.
+* Handling of a **SELECT** command.
+* Handling of **INSERT** / **UPDATE** commands.
+
+#### Supported SQL servers:
+* MySql
+
+> Other servers could become available in future updates sponsored by community or via members contribution. More about implementing custom servers [here]().
 
 ## Type replacer
 A manager that provides a way to develop a **plugin-friendly** handlers that should operate **undefined types** that will provided by plugin DLLs.
@@ -19,7 +26,7 @@ Using the manager you could create a bridge between default types provided by co
 
 **Example:** The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **TypeReplacer** into the **AuthorityController** queries to provide the way to redefine the default data structures into the projects powered by it. 
 
-The [Datum Point](https://github.com/ElbyFross/datum-point) powered by the **DNF** overrides the default `User` or `BanInfo` classes from the **DNF AuthorityController** by self ones that have new members required to the app purposes.
+The [Datum Point](https://github.com/ElbyFross/datum-point) powered by the **DNF** overrides the default `User` and `BanInfo` classes from the **DNF AuthorityController** by self ones that have new members required to the app purposes.
 
 ## Members handler
 The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes features via a `MembersHandler` class that provides a lot of new ways to operate attributes and members simplifying development process.
@@ -32,6 +39,11 @@ The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes featu
 **A case of using:** The API provides you useful features for operating a reflection of a source code that provides you an opportunity to use the source not only like an executable one but as a descritor for an application. 
 
 **Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) has been using the features of the **UDO MembersHandler** for auto-generate a UI based on markups from a user's source. [More about..](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
+
+## Assemblies handler
+A small handler that simplify search and loading of assemblies from user directories.
+
+**Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) and the [Doloro Networking Framework](https://github.com/ElbyFross/doloro-networking-framework) use that handler for loading user plugins.
 
 ## Binary features
 

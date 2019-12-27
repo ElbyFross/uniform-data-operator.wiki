@@ -1,5 +1,5 @@
 ***
-# SQL Operators
+## SQL Operators
 ### Tutorials
 * [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL_attributes_overiview)
 * [Cutom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator)
@@ -9,8 +9,7 @@
 * [SQLOperatorHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/SqlOperatorHandler)
 
 ***
-
-# Assemblies management
+## Assemblies management
 ### API
 * [AssembliesHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/AssembliesHandler)
 * [MembersHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/MembersHandler)
@@ -18,7 +17,7 @@
 
 ***
 
-# Binary
+## Binary
 ### API
 * [SteamHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/BinarySteamHandler)
 * [BinaryHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/BinaryHandler)

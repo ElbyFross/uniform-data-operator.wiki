@@ -28,6 +28,8 @@ Using the manager you could create a bridge between default types provided by co
 
 The [Datum Point](https://github.com/ElbyFross/datum-point) powered by the **DNF** overrides the default `User` and `BanInfo` classes from the **DNF AuthorityController** by self ones that have new members required to the app purposes.
 
+[More about...](https://github.com/ElbyFross/uniform-data-operator/wiki/TypeRaplacer)
+
 ## Members handler
 The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes features via a `MembersHandler` class that provides a lot of new ways to operate attributes and members simplifying development process.
 
@@ -40,10 +42,14 @@ The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes featu
 
 **Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) has been using the features of the **UDO MembersHandler** for auto-generate a UI based on markups from a user's source. [More about..](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 
+[More about...](https://github.com/ElbyFross/uniform-data-operator/wiki/MembersHandler)
+
 ## Assemblies handler
 A small handler that simplify search and loading of assemblies from user directories.
 
 **Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) and the [Doloro Networking Framework](https://github.com/ElbyFross/doloro-networking-framework) use that handler for loading user plugins.
+
+[More about...](https://github.com/ElbyFross/uniform-data-operator/wiki/AssembliesHandler)
 
 ## Binary features
 The framework provides a list of features for handling a binary data.
@@ -53,11 +59,18 @@ One of the core part is the async handler that manage binary streams. It provide
 
 **Example:** The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **StreamHandler** features for exchanging a data between a server and clients.
 
+
+[More about...](https://github.com/ElbyFross/uniform-data-operator/wiki/Binary_SteamHandler)
+
 ### Binary handler
 Provides an API for converting data from/to a binary format.
 
+[More about...](https://github.com/ElbyFross/uniform-data-operator/wiki/BinaryHandler)
+
 ### Boyer-Moore algorithm
 An API that implements the [Boyer-Moore](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_string-search_algorithm) algorithm adapted for binary data. That suitable if you should to find exact fragment into the binary array.
+
+[More about...](https://github.com/ElbyFross/uniform-data-operator/wiki/BoyerMoore)
 
 # Getting started
 ## Import

@@ -1,6 +1,6 @@
 # Welcome to the **Uniform Data Operator** wiki!
 
-The **UDO** is a powerful framework that highly simplify managing of a cross apps data. Moreover using **UDO** standardize a in-app data architecture and prevents occurring of spaghetti like code on the late stages of development.
+The **UDO** is a powerful framework that highly simplify managing of a cross apps data. Moreover using the framework standardize an in-app data architecture and prevents occurring of spaghetti like code on the late stages of development.
 
 The one of the core features is automatization of data exchange between client applications and **SQL** servers.
 
@@ -18,7 +18,7 @@ One of most important features of the **UDO**, that allow bridging of an app wit
 #### Supported SQL servers:
 * MySql
 
-> Other servers could become available in future updates sponsored by community or via members contribution. More about implementing custom servers [here]().
+> Other servers could become available in future updates sponsored by community or via members contribution. More about how to implement a custom server you can find [here](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator).
 
 ## Type replacer
 A manager that provides a way to develop a **plugin-friendly** handlers that should operate **undefined types** that will provided by plugin DLLs.

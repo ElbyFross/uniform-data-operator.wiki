@@ -8,7 +8,7 @@ Still the tend to standardized work process not cause a lack of free space for a
 
 # Why you would select the UDO for your project?
 ## SQL Operator
-One of most important features of the **UDO**, that allow bridging of an app with a SQL server and automatization of the common tasks.
+One of most important features of the *UDO*, that allow bridging of an app with a SQL server and automatization of the common tasks.
 
 #### Automatized features:
 * Creation of schemas and tables by table descriptor classes defined into the app.
@@ -46,6 +46,18 @@ A small handler that simplify search and loading of assemblies from user directo
 **Example:** The [WPF Handler](https://github.com/ElbyFross/wpf-handler) and the [Doloro Networking Framework](https://github.com/ElbyFross/doloro-networking-framework) use that handler for loading user plugins.
 
 ## Binary features
+The framework provides a list of features for handling a binary data.
+
+### Stream handler
+One of the core part is the async handler that manage binary streams. It provides auto split data on the packages before streaming and controls them receiving by other client by automatic exchanging of system messeges. That prevent freezing of the app because big data handled by parts.
+
+**Example:** The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **StreamHandler** features for exchanging a data between a server and clients.
+
+### Binary handler
+Provides an API for converting data from/to a binary format.
+
+### Boyer-Moore algorithm
+An API that implements the [Boyer-Moore](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_string-search_algorithm) algorithm adapted for binary data. That suitable if you should to find exact fragment into the binary array.
 
 # Getting started
 ## Import

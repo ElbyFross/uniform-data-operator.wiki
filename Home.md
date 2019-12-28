@@ -1,6 +1,6 @@
 # Welcome to the **Uniform Data Operator** wiki!
 
-The **UDO** is a powerful framework that highly simplify managing of a cross apps data. Moreover using the framework standardize an in-app data architecture and prevents occurring of spaghetti like code on the late stages of development.
+The **UDO** is a powerful framework that highly simplify managing of a cross apps data. Moreover using the framework standardize an in-app data architecture and prevents occurring of spaghetti-like data relations on the late stages of development.
 
 The one of the core features is automatization of data exchange between client applications and **SQL** servers.
 

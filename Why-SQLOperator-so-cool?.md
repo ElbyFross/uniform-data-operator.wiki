@@ -13,10 +13,10 @@ Let's talk about work process that you'll face during the development of an app 
 
 # Devempment process with the UDO
 1. Developing of a database model. 
-> You no need to create the database on a server based on the model by yourself. The **UDO** will take care about later.
-2. Creating markup table class. Define a properties and configuration by attributes.
-> You no need to create an API for bridging the server and app for data exchange. A lot of common task can be covered by provided API and even not requires writing SQL queries manually.
-3. Start the app. It will automatically connect to the server with defined configuration and create all the tables that still not created.
+> You no need to create the database on a server based on the model by yourself. The **UDO** will take care about that later.
+2. Creating table classes. Configurating members by attributes.
+> You no need to create an API for bridging the server and app for data exchange. A lot of common tasks can be covered by provided API and even not require writing SQL queries manually.
+3. Starting the app. It will automatically connect to the server with defined configuration and create all the tables that still not created.
 
 ### Optionally:
 If something went wrong an you should to change database model then you should drop the database and modifying the app's source code. 

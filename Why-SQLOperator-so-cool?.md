@@ -7,7 +7,7 @@ Let's talk about work process that you'll face during the development of an app 
 4. Developing API for handle every possible queries for giving the app opportunity to manage database data.
 ### Optionally:
 5. Something went wrong... we need a different columns and tables... Here we go again. 
-6. *Come back to the first step and fix a problems on each next.* 
+6. Come back to the first step and fix a problems on each next.
 7. Spend hundreds hours on getting a good database and API because every change damage the base level of the process.
 8. Congrats! You work is done. But I am bet, you hoping that you will never come back to the first step again.
 

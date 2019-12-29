@@ -20,6 +20,10 @@ One of most important features of the *UDO*, that allow bridging of an app with 
 
 > Other servers could become available in future updates sponsored by community or via members contribution. More about how to implement a custom server you can find [here](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator).
 
+***
+[Why that the awesome feature?](https://github.com/ElbyFross/uniform-data-operator/wiki/Why-SQLOperator-so-cool%3F)
+***
+
 ## Type replacer
 A manager that provides a way to develop a **plugin-friendly** handlers that should operate **undefined types** that will provided by plugin DLLs.
 Using the manager you could create a bridge between default types provided by core application and new types provided by plugins. 

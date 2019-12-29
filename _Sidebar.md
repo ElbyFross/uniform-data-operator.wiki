@@ -1,4 +1,7 @@
 ## SQL Operators
+#### Info
+* [Why it's cool?](https://github.com/ElbyFross/uniform-data-operator/wiki/Why-SQLOperator-so-cool%3F)
+
 #### Tutorials
 * [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL_attributes_overiview)
 * [Custom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator)

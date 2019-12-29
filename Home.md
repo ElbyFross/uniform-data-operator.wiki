@@ -21,7 +21,7 @@ One of most important features of the *UDO*, that allow bridging of an app with 
 > Other servers could become available in future updates sponsored by community or via members contribution. More about how to implement a custom server you can find [here](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator).
 
 ***
-[Why that the awesome feature?](https://github.com/ElbyFross/uniform-data-operator/wiki/Why-SQLOperator-so-cool%3F)
+Read more about [why that the awesome feature?](https://github.com/ElbyFross/uniform-data-operator/wiki/Why-SQLOperator-so-cool%3F)
 ***
 
 ## Type replacer

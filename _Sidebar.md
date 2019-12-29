@@ -4,7 +4,7 @@
 
 #### Tutorials
 * [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL_attributes_overiview)
-* [Custom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator)
+* [Implementing a custom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator)
 
 #### API
 * [ISqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/ISqlOperator)

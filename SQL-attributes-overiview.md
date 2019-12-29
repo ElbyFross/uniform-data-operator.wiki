@@ -38,29 +38,29 @@ A following article describes a case of using for each attribute.
 ### Path defining
 The following attributes basically define a directory of members into the connected database.
 
-* `Table`
-* `Column`
+* `Table` - an attribute that causes auto-generation of a table on the SQL server based on members declared in the relative class or structure.
+* `Column`- describes column metadata that will be added to server database.
 
 ### Relations and behavior
-* `IsPrimaryKey`
-* `IsForeignKey`
-* `IsAutoIncrement`
-* `IsBinary`
-* `IsUnique`
+* `IsPrimaryKey` - defines if the column value is a primary key for access a row.
+* `IsForeignKey` - defines a reference to the column value from some other table.
+* `IsAutoIncrement` - is value of this column would incremented relative to previous one during init. Could be defined ony for `int` fields and properties.
+* `IsBinary` - is data would stored in binary format.
+* `IsUnique` - is a value must be unique for the column. 
 
 ### Value
-* `IsNotNull`
-* `IsUnsigned`
-* `IsZeroFill`
-* `IsGenerated`
-* `Default`
+* `IsNotNull`- is value always not null.
+* `IsUnsigned` - is value can't has a sign. Available only for integer members.
+* `IsZeroFill` - is value would be filled by zero by default? Only for numerical columns. If you sure that the value can't be negative enable it to reduce allocating memory.
+* `IsGenerated` - if true value will generated computed by expression. Define the expression in the `Default` attribute instead just a value. Has two modes: **Virtual** and **Stored**. If defined the virtual mode then the value will not be stored into the database and will computing during each call.
+* `Default` - defines a default value of the column. In case if the column is generated then contains an expression for the value computing.
 
 ### Optional
-* `Commentary`
+* `Commentary` - some commentary that will be added to the column or table during generation process.
 
 ### Modifiers
-* `DBPathOverride`
-* `SetQueryIgnore`
+* `DBPathOverride` - overrides a path of member into the database for attributes that looking for this attribute. 
+* `SetQueryIgnore` - can be defined to ignore of writing this value during set-like queries to server.
 
 # Example
 The following example contains a simple class that will declare the table into a MySql server database.

@@ -22,7 +22,7 @@ Let's talk about work process that you'll face during the development of an app 
 If something went wrong an you should to change database model then you should drop the database and modifying the app's source code. 
 
 The **UDO** will save a lot of time because it simplify the steps.
-* You haven't an SQL queries (onlu for uncommon tasks) so you no need to update them up to the relevant DB model.
+* You haven't an SQL queries (only for uncommon tasks) so you no need to update them up to the relevant DB model.
 * Updating of the source code that describe a table is very simple and fast. Depending from a required modification you or change an attributes (in case of columns params changed), or adding new members (if you need new columns or tables).
 * Database deployment to the server is automatized. You no need to make an SQL queries manually. SQL handler generate all required queries by itself.
 

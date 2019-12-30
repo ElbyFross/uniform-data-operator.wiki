@@ -62,12 +62,7 @@ The following attributes basically define a directory of members into the connec
 * `DBPathOverride` - overrides a path of member into the database for attributes that looking for this attribute. 
 * `SetQueryIgnore` - can be defined to ignore of writing this value during set-like queries to server.
 
-# Example
-The following example contains a simple class that will declare the table into a MySql server database.
-#### C#
-```
-```
-
 # Links
 ### Example projects
+* [Example table descriptor](https://github.com/ElbyFross/uniform-data-operator/blob/master/Tests/BaseTests/Types/TableType.cs)
 ### Relative pages

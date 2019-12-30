@@ -10,6 +10,9 @@
 * [ISqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/ISqlOperator)
 * [SQLOperatorHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/SqlOperatorHandler)
 
+#### MySql
+* [Related attributes](https://github.com/ElbyFross/uniform-data-operator/wiki/MySql_related_attributes)
+
 ## Assemblies management
 #### API
 * [AssembliesHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/AssembliesHandler)

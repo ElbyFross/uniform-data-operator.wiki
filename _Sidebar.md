@@ -5,6 +5,7 @@
 #### Tutorials
 * [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL-attributes-overiview)
 * [Creating a table descriptor](https://github.com/ElbyFross/uniform-data-operator/wiki/Creating-a-table-descriptor)
+* [Overriding a table descriptor](https://github.com/ElbyFross/uniform-data-operator/wiki/Overriding-a-table-descriptor)
 * [Implementing a custom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom-SqlOperator)
 
 #### API

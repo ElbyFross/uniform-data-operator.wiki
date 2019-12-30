@@ -5,6 +5,8 @@ A handler that provides a common API for:
 * handling an query-time **events**
 * handling **markup** members
 
+The handler stored into namespace `UniformDataOperator.Sql`.
+
 # 
 If you using the framework like a tool and not trying to add new operators then will be enough to know only three points:
 * `Active` property contains a current active operator. Use it to access the operator.

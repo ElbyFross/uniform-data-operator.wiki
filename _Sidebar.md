@@ -3,16 +3,16 @@
 * [Why it's cool?](https://github.com/ElbyFross/uniform-data-operator/wiki/Why-SQLOperator-so-cool%3F)
 
 #### Tutorials
-* [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL_attributes_overiview)
-* [Creating a table descriptor](https://github.com/ElbyFross/uniform-data-operator/wiki/Creating_a_table_descriptor)
-* [Implementing a custom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom_SqlOperator)
+* [SQL attributes overview](https://github.com/ElbyFross/uniform-data-operator/wiki/SQL-attributes-overiview)
+* [Creating a table descriptor](https://github.com/ElbyFross/uniform-data-operator/wiki/Creating-a-table-descriptor)
+* [Implementing a custom SqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/Custom-SqlOperator)
 
 #### API
 * [ISqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/ISqlOperator)
 * [SQLOperatorHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/SqlOperatorHandler)
 
 #### MySql
-* [Related attributes](https://github.com/ElbyFross/uniform-data-operator/wiki/MySql_related_attributes)
+* [Related attributes](https://github.com/ElbyFross/uniform-data-operator/wiki/MySql-related-attributes)
 
 ## Assemblies management
 #### API
@@ -22,7 +22,7 @@
 
 ## Binary features
 #### API
-* [SteamHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/Binary_SteamHandler)
+* [SteamHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/Binary-SteamHandler)
 * [BinaryHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/BinaryHandler)
 
 #### Algorithms

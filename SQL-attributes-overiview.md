@@ -59,7 +59,7 @@ The following attributes basically define a directory of members into the connec
 * `Commentary` - some commentary that will be added to the column or table during generation process.
 
 ### Modifiers
-* `DBPathOverride` - overrides a path of member into the database for attributes that looking for this attribute. 
+* `DBPathOverride` - overrides a path of member into the database for attributes that looking for this attribute. Can be defined only for a classes or structures.
 * `SetQueryIgnore` - can be defined to ignore of writing this value during set-like queries to server.
 
 # Links

@@ -8,7 +8,7 @@ Still the tend to standardized work process not cause a lack of free space for a
 
 # Why you would select the UDO for your project?
 ## SQL Operator
-One of most important features of the *UDO*, that allow bridging of an app with a SQL server and automatization of the common tasks.
+One of most important features of the **UDO**, that allow bridging of an app with a SQL server and automatization of the common tasks.
 
 #### Automatized features:
 * Creation of schemas and tables by table descriptor classes defined into the app.

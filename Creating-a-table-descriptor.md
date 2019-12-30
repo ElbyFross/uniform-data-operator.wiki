@@ -7,13 +7,28 @@ That article describes the rules, recommendations and examples.
 # Examples
 
 ## Simple table
+The following example describes a simple table class.
 #### C#
 ```
 ```
 
 ## Related tables
+In that example will be used 2 tables. The first one will use a column for the second like a foreign key.
 
-## MySql
+#### C#
+```
+```
+
+```
+```
+
+
+## MySql friendly table
+The following example will define the columns with a types specific to the MySql server only.
+
+#### C#
+```
+```
 
 # Links
 ### Projects

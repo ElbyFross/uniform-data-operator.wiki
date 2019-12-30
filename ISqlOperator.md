@@ -10,4 +10,5 @@ You could use `MySqlDataOperator` like an example. All steps is commented in the
 
 `MySqlDataOperator` it's an `ISqlOperator` specified for work with **MySql** servers.
 
-[Source code](https://github.com/ElbyFross/uniform-data-operator/tree/master/SQL/MySQL)
+# Links
+* [Source](https://github.com/ElbyFross/uniform-data-operator/tree/master/SQL/MySQL) of the MySqlDataOperator

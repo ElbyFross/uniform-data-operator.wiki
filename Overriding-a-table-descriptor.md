@@ -9,6 +9,13 @@ Such kind of redefinition is provided by the **UDO** via a `DBPathOverride` attr
 * If the `targetAttribute` value is null then overriding will affect each attribute that has not a binded `DBPathOverrideAttribute`.
 
 # Example
+
+## Using case example
+The [Datum Point]() redefines an [User](https://github.com/ElbyFross/doloro-networking-framework/blob/master/Addons/AuthorityController/Data/Personal/User.cs) and [BanInformation](https://github.com/ElbyFross/doloro-networking-framework/blob/master/Addons/AuthorityController/Data/Personal/BanInformation.cs) table descriptors defined by the [DoloroNetworkingFramework](https://github.com/ElbyFross/doloro-networking-framework)'s addon [AutorityControler](https://github.com/ElbyFross/doloro-networking-framework/tree/master/Addons/AuthorityController) by the custom ones ([User](https://github.com/ElbyFross/datum-point/blob/master/Core/THB%20Data%20Types/Personality/User.cs), [BanInformation](https://github.com/ElbyFross/datum-point/blob/master/Core/THB%20Data%20Types/Personality/BanInformation.cs)) that has a members suitable for app's purposes. 
+
+There is added much more properties for user personalization and appending to the corporate infrastructure of an organization using the **Datum Point** ecosystem.
+
+## A code example
 In the following example we will declare some base table and then define a derived one that redefine base params.
 
 #### C# 

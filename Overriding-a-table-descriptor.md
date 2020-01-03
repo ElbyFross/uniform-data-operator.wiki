@@ -20,8 +20,23 @@ In the following example we will declare some base table and then define a deriv
 
 #### C# 
 ```
-```
+// Defining a new table.
+[Table("baseSchemaName", "baseTableName")]
+[Serializable]
+public class BaseTableDescriptor
+{
+    // Unique id of this user to allow services access.
+    [Column("userid", DbType.Int32), IsPrimaryKey, IsNotNull, IsAutoIncrement(0)]
+    [MySqlDBTypeOverride(MySqlDbType.Int32, "INT")]
+    public uint id;
 
+    public void DoSomething()
+    {
+       // Some API feature here.
+    }
+}
+```
+In the base table available by the `baseSchemaName.baseTableName` path in a database. There added a single primary key column and some API for handle the stored data.
 ```
 [Serializable]
 
@@ -45,4 +60,9 @@ public partial class NewTableDescriptor: BaseTableDescriptor
     public string newStrColumn = null;
 }
 ```
-
+In the new table descriptor we do a several important steps that will emplained next.
+1. Inheriting the `BaseTableDescriptor` class by the new one.
+2. Defining the new Table attribute with a new path.
+3. Excluding the `BaseTableDescriptor` from the handling and addinig the bridge to the new type via the `TypeReplacer`.
+4. Overriding the schema's name for the members defined into the base descriptor by adding the `DBPathOverride` attribute with defined `schema` field.
+5. Adding new members to the `NewTableDescriptor` class.

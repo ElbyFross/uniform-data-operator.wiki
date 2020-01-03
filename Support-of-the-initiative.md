@@ -1,6 +1,6 @@
 # Why should I support the initiative?
 
-# How could I support the development?
+# How could I help?
 ### Financially
 
 ### Code contribution

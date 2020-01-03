@@ -5,7 +5,7 @@ Such kind of redefinition is provided by the **UDO** via a `DBPathOverride` attr
 
 * All the markup attributes that change already defined metadata stored into the `UniformDataOperator.Sql.Markup.Modifiers` namespace.
 * `DBPathOverrideAttribute` can be defined only for classes and structures.
-* You should define a multiply `DBPathOverride` attributes and bind each to a different type of other marup attributes.
+* You could define a multiply `DBPathOverride` attributes and bind each to a different type of other marup attributes.
 * If the `targetAttribute` value is null then overriding will affect each attribute that has not a binded `DBPathOverrideAttribute`.
 
 # Example
@@ -20,5 +20,29 @@ In the following example we will declare some base table and then define a deriv
 
 #### C# 
 ```
+```
+
+```
+[Serializable]
+
+// Defining a new table.
+[Table("newSchemaName", "newTableName")]
+
+// Requiesting type bridging via the `TypeReplacer`.
+// The `BaseTableDescriptor` will not be called and 
+// the base table will be skiped during the generation time.
+[TypeReplacer(typeof(BaseTableDescriptor), typeof(NewTableDescriptor), 500)]
+
+// Overrinding the schema title using into the base table.
+[DBPathOverride(schema = "newSchemaName")]
+public partial class NewTableDescriptor: BaseTableDescriptor
+{
+    // Declaring a new column.
+    [Column("newMember", System.Data.DbType.String)]
+
+    // Specifying the type for the MySql servers.
+    [MySqlDBTypeOverride(MySqlDbType.VarChar, "VARCHAR(100)")]
+    public string newStrColumn = null;
+}
 ```
 

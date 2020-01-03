@@ -18,3 +18,4 @@ You are using the free project, here is no fees. So you could hold your improvem
 * The contribution is a good way to extend your CV.
 
 ## How I could support the development?
+More about available **options** and **benefits** you could find [here](https://github.com/ElbyFross/uniform-data-operator/wiki/Support-of-the-initiative). 

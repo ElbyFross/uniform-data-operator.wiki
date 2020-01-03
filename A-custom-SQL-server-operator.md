@@ -18,4 +18,3 @@ You are using the free project, here is no fees. So you could hold your improvem
 * The contribution is a good way to extend your CV.
 
 ## How I could support the development?
-

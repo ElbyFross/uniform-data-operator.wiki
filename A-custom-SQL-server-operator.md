@@ -38,9 +38,25 @@ namespace UniformDataOperator.Sql.YourServerName
 >**Example:** `MySqlDataOperator`, `MSSqlServerDataOperator`, etc.
 
 3. Implement all the members declared into the `ISqlOperator` interface. 
-The documentation for `ISqlOperator` members allowed via the local auto-generated documentation by the pass
-`YOUR_DIRECTORY/UDO_REPOSITORY/Doxygen/html/d1/dad/interface_uniform_data_operator_1_1_sql_1_1_i_sql_operator.html` 
-> Where `YOUR_DIRECTORY` is the directory where stored the GitHub repositories.
-> `UDO_REPOSITORY` is a name of the folder with a copy of the UniformDataOperator repository.
+The documentation for `ISqlOperator` members available via the local documentation. Use `Documentation.lnk` into the root directory to access it.
 
 ## Why `ISQLOperator` should implements exactly that list  of the commands?
+### Metadata
+* Server adress members group -
+* Impersonating members group -
+
+### Atomic API
+* `Connection` management members group - 
+* `NewCommand` members group- 
+* `MemberToParameter` - 
+
+### Modifying API
+* `DisableSqlChecks` members group -
+* `ValidateTableMember` -
+
+### Data insert/update API
+* `SetToTable` members group - 
+
+### Data select API
+* `SetToObject` members group -
+* `SetToObjects` members group -

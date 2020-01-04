@@ -68,3 +68,10 @@ The group of API members for tracking a database modification. Manages the rules
 
 ### Recovery API
 A `Backup` and `Restore` methods for managing of containers with a database copies.
+
+# Links
+### Projects
+* [MySqlDataOperator](https://github.com/ElbyFross/uniform-data-operator/tree/master/SQL/MySQL)
+### Relative pages
+* [ISqlOperator](https://github.com/ElbyFross/uniform-data-operator/wiki/ISqlOperator)
+* [SqlOperatorHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/SqlOperatorHandler)

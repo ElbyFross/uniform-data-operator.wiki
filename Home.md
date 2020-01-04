@@ -33,7 +33,7 @@ Using the manager you could create a bridge between default types provided by co
 The [Datum Point](https://github.com/ElbyFross/datum-point) powered by the **DNF** overrides the default `User` and `BanInfo` classes from the **DNF AuthorityController** by self ones that have new members required to the app purposes.
 
 ## Members handler
-The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes features via a `MembersHandler` class that provides a lot of new ways to operate attributes and members simplifying development process.
+The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes features via a `MembersHandler` class that provides a lot of new ways to handle attributes and members simplifying development process.
 
 #### Main feature groups:
 * Search

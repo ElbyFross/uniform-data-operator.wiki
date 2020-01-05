@@ -89,7 +89,8 @@ var runtimeAttrInfo1 = new MembersHandler.RuntimeAttributeInfo(
          attrParam1, attrParam2, ..., attrParamN))
 
 // Other attributes description.
-
+var runtimeAttrInfo1 = ...
+...
 var runtimeAttrInfoN = ...
 
 // Builing a runtime type.

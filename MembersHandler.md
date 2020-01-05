@@ -83,16 +83,26 @@ The following example generating a runtime type with a new attribute that wasn't
 
 #### C#
 ```
+// Defining a metadata for a new attribute.
+var runtimeAttrInfo1 = new MembersHandler.RuntimeAttributeInfo(
+         typeof(NewAttribute),
+         attrParam1, attrParam2, ..., attrParamN))
+
+// Other attributes description.
+
+var runtimeAttrInfoN = ...
+
+// Builing a runtime type.
 var runtimeType= MembersHandler.AddAttribute(
      "RuntimeAssemblyName",
      typeof(BaseType),
-
-     new MembersHandler.RuntimeAttributeInfo(
-         typeof(NewAttribute),
-         attrParam1, attrParam2, ..., attrParamN));
+     runtimeAttrInfo1,
+     ...,
+     runtimeAttrInfoN);
 ```
 
 * `RuntimeAssemblyName` - set your own name for the runtime built members.
 * `BaseType` - type that will be inherited by the new type.
 * `NewAttribute` - an attribute's type that will be added to the type's metadata.
 * `attrParam1` to `attrParamN` - params that will sent to the attribute constructor.
+* `runtimeAttrInfo1` to `runtimeAttrInfoN` - an attribute descriptors for an each new attribute.

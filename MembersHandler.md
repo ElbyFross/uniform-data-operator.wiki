@@ -86,8 +86,10 @@ The following example generating a runtime type with a new attribute that wasn't
 var runtimeType= MembersHandler.AddAttribute(
      "RuntimeAssemblyName",
      typeof(BaseType),
-     typeof(NewAttribute),
-     attrParam1, attrParam2, ..., attrParamN);
+
+     new MembersHandler.RuntimeAttributeInfo(
+         typeof(NewAttribute),
+         attrParam1, attrParam2, ..., attrParamN));
 ```
 
 * `RuntimeAssemblyName` - set your own name for the runtime built members.

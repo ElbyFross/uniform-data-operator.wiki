@@ -3,10 +3,11 @@ One of the core part is the async handler that manage binary streams. It provide
 
 **Example:** The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **StreamHandler** features for exchanging a data between a server and clients.
 
+* The API available via the `UniformDataOperator.Binary.IO.StreamHandler` static class.
 * Has two modes of trasmission: **One way** and **Duplex**. 
     * Duplex transmission requires two way stream chanel and sends next package only when client informs server that a previous one received. 
     * One way transmission suitable for cases when server don't know about client state. Into that mode the server just wait a safe time before sending a next package. This mode not guarantee that the client received all the data. The client should detect indexes of a skipped packages and request them from server repeatedly.
-* The index of current package encoded into the first **4 bytes** of the package. Convert it back via the `BitConverter.ToInt32(HEADER)`.
+* The index of current package encoded into the first **4 bytes** of the package. Convert it back via the `BitConverter.ToInt32(HEADER)`, where `HEADER` is a 4 bytes array.
 
 
 # Examples

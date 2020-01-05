@@ -12,17 +12,70 @@ The **UDO** extends an API of the `MemberInfo` and the `Attribute` classes featu
 
 # Examples
 ## Search
-The following example demonstrates a searching of members with or without a certain attributes.
+That example demonstrates a searching of members with or without a certain attributes.
 
 #### C#
 ```
+// The following class has members with defined attributes.
+public class ExampleClass
+{
+    [SomeAttribute1]
+    [SomeAttribute2]
+    [SomeExcludingAttribute]
+    public int a = 10;
+    
+    [SomeAttribute1]
+    public strign b = "abc";
+        
+    [SomeAttribute2]
+    public float c = 4.45f;
+}
 ```
+Let's get a members with defined `SomeAttribute1` attribute.
+#### C#
+```
+var members = MembersHandler.FindMembersWithAttribute
+                        <SomeAttribute1>(typeof(ExampleClass));
+```
+The `members` collection will contains `MemberInfo` for the `a` and `b` members.
+
+Now let's excluede from the collection members with the `SomeExcludingAttribute` attribute.
+#### C#
+```
+members = MembersHandler.FindMembersWithoutAttribute
+                        <SomeExcludingAttribute>(typeof(ExampleClass));
+```
+The `members` now contains only the `b` member.
 
 ## Value management
 The following example manages a member's value.
 
 #### C#
 ```
+// Some class that will be used as data container.
+public class ExampleClass2
+{
+    // The member that will be managed.
+    public int a = 42;
+}
+```
+Instantiating the object.
+```
+var obj = new ExampleClass2();
+```
+
+Getting a member info related to the `a` field from the `ExampleClass2`
+```
+var member = typeof(ExampleClass2).GetMember("a");
+```
+
+The following code gets for a value of the `a` field from the instance of the `ExampleClass2` and increments the value with 1.
+```
+// Receving a value.
+var currentValue = MembersHandler.GetValue(obj, member);
+
+// Incrementing the value and applying to the member.
+Members.Handler.SetValue(obj, member, currentValue + 1);
 ```
 
 ## Assembly extension

@@ -114,5 +114,7 @@ The `STRING_MESSAGE` is a some string message.
 
 # Links 
 ### Projects
+* [Tests](https://github.com/ElbyFross/uniform-data-operator/blob/master/Tests/BaseTests/Binary/BinaryHandlerTests.cs)
 
 ### Related pages
+* [BinaryHandler](https://github.com/ElbyFross/uniform-data-operator/wiki/BinaryHandler)

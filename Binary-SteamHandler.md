@@ -16,6 +16,49 @@ The following example demonstrates a data exchange via the binary stream.
 
 #### C#
 ```
+// Starting a memory stream.
+var stream = new MemoryStream();
+            
+// An async task that handles a data receiving.
+var reading = new Task(async delegate ()
+{
+    try
+    {
+        // Array that will contain binary data.
+        byte[] data = null;
+
+        // Wating for a data.
+        while (data == null)
+        {
+            // Trying to receive a data.
+            data = await StreamHandler.StreamReaderAsync(stream);
+        }
+
+        // Converting the string from the binary format to the normal.
+        var receivedMessage = BinaryHandler.FromByteArray<string>(data);
+    }
+    catch (Exception ex)
+    {
+        // Handle errors here.
+    }
+});
+
+// An async task that handles information sending.            
+var writing = new Task(async delegate ()
+{
+    // Converting message to the binary format.
+    var sharingData = BinaryHandler.ToByteArray("Sample messge");
+
+    // Sending the data to the client.
+    await StreamHandler.StreamWriterAsync(
+        stream,
+        StreamChanelMode.Duplex,
+        sharingData);
+});
+
+//  Starting the async tasks.
+reading.Start();
+writing.Start();
 ```
 
 ## Named pipes data exchange
@@ -27,7 +70,7 @@ The following example demonstrates a `string` data exchange between a `NamedPipe
 var client = new System.IO.Pipes.NamedPipeClientStream("TESTPIPE");
 var server = new System.IO.Pipes.NamedPipeServerStream("TESTPIPE");
 
-// An async task that will handle the client side.
+// An async task that will handles the client side.
 var reading = new Task(async delegate ()
 {
     // Waiting to server connection.
@@ -44,7 +87,7 @@ var reading = new Task(async delegate ()
     }
 });
 
-// An async task that will handle the server side.
+// An async task that will handles the server side.
 var writing = new Task(async delegate ()
 {
     // Waiting for client.

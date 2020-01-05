@@ -19,11 +19,55 @@ The following example demonstrates a data exchange via the binary stream.
 ```
 
 ## Named pipes data exchange
-The following example demonstrates a data exchange between a `NamedPipeClientStream` instance and a `NamedPipeServerStream` instance.
+The following example demonstrates a `string` data exchange between a `NamedPipeClientStream` instance and a `NamedPipeServerStream` instance.
 
 #### C#
 ```
+// Creating a server and client handlers.
+var client = new System.IO.Pipes.NamedPipeClientStream("TESTPIPE");
+var server = new System.IO.Pipes.NamedPipeServerStream("TESTPIPE");
+
+// An async task that will handle the client side.
+var reading = new Task(async delegate ()
+{
+    // Waiting to server connection.
+    await client.ConnectAsync();
+
+    try
+    {
+        // Data to message format.
+        string receivedMessage = await StreamHandler.StreamReaderAsync<string>(client);
+    }
+    catch (Exception ex)
+    {
+        // Handle errors here.
+    }
+});
+
+// An async task that will handle the server side.
+var writing = new Task(async delegate ()
+{
+    // Waiting for client.
+    await server.WaitForConnectionAsync();
+
+    try
+    {
+        // Sending the message to the stream.
+        await StreamHandler.StreamWriterAsync(server, STRING_MESSAGE);
+    }
+    catch (Exception ex)
+    {
+        // Handle errors here.
+    }
+});
+
+//  Starting the async tasks.
+reading.Start();
+writing.Start();
 ```
+
+The `STRING_MESSAGE` is a some string message.
+
 
 # Links 
 ### Projects

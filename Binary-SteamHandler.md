@@ -1,0 +1,30 @@
+# Remarks
+One of the core part is the async handler that manage binary streams. It provides auto split data on the packages before streaming and controls them receiving by other client by automatic exchanging of system messeges. That prevent freezing of the app because big data handled by parts.
+
+**Example:** The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **StreamHandler** features for exchanging a data between a server and clients.
+
+* Has two modes of trasmission: **One way** and **Duplex**. 
+    * Duplex transmission requires two way stream chanel and sends next package only when client informs server that a previous one received. 
+    * One way transmission suitable for cases when server don't know about client state. Into that mode the server just wait a safe time before sending a next package. This mode not guarantee that the client received all the data. The client should detect indexes of a skipped packages and request them from server repeatedly.
+* The index of current package encoded into the first **4 bytes** of the package. Convert it back via the `BitConverter.ToInt32(HEADER)`.
+
+
+# Examples
+## MemoryStream data exchange
+The following example demonstrates a data exchange via the binary stream.
+
+#### C#
+```
+```
+
+## Named pipes data exchange
+The following example demonstrates a data exchange between a `NamedPipeClientStream` instance and a `NamedPipeServerStream` instance.
+
+#### C#
+```
+```
+
+# Links 
+### Projects
+
+### Related pages

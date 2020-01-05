@@ -75,7 +75,7 @@ The following code gets for a value of the `a` field from the instance of the `E
 var currentValue = MembersHandler.GetValue(obj, member);
 
 // Incrementing the value and applying to the member.
-Members.Handler.SetValue(obj, member, currentValue + 1);
+MembersHandler.SetValue(obj, member, currentValue + 1);
 ```
 
 ## Assembly extension

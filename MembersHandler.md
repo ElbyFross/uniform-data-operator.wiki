@@ -79,8 +79,18 @@ MembersHandler.SetValue(obj, member, currentValue + 1);
 ```
 
 ## Assembly extension
-The following example generating a runtime member with some new attribute that wasn't defined before compilation.
+The following example generating a runtime type with a new attribute that wasn't defined before compilation for he base type.
 
 #### C#
 ```
+var runtimeType= MembersHandler.AddAttribute(
+     "RuntimeAssemblyName",
+     typeof(BaseType),
+     typeof(NewAttribute),
+     attrParam1, attrParam2, ..., attrParamN);
 ```
+
+* `RuntimeAssemblyName` - set your own name for the runtime built members.
+* `BaseType` - type that will be inherited by the new type.
+* `NewAttribute` - an attribute's type that will be added to the type's metadata.
+* `attrParam1` to `attrParamN` - params that will sent to the attribute constructor.

@@ -2,6 +2,8 @@
 A manager that provides a way to develop a **plugin-friendly** handlers that should operate **undefined types** that will provided by plugin DLLs.
 Using the manager you could create a bridge between default types provided by a core application and new types provided via plugins. 
 
+* The API stored into the `UniformDataOperator.AssembliesManagement.Modifiers` namespace.
+
 ## Example of using 
 The [Doloro Networking Framework (DNF)](https://github.com/ElbyFross/doloro-networking-framework) use the **TypeReplacer** into the **AuthorityController** queries to provide the way to redefine the default data structures into the projects powered by it. 
 
